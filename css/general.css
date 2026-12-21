@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: "Piazzolla";
+    src: url("../assets/font/Piazzolla/Piazzolla-VariableFont_opsz,wght.ttf");
+}
+
+@font-face {
+    font-family: "Instrument Sans";
+    src: url("../assets/font/Instrument_Sans,Piazzolla/Instrument_Sans/InstrumentSans-VariableFont_wdth,wght.ttf");
+}
+
+:root {
+    --color-azul: #1D2881;
+    --color-beige: #BAB49C;
+    --color-marfil: #F8F6F0;
+    --color-negro: #000000;
+}
+
+body {
+    font-family: "Instrument Sans", sans-serif;
+    background-color: var(--color-marfil);
+    color: var(--color-negro);
+}
+
+h1, h2, h3 {
+    font-family: "Piazzolla", serif;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+
+.header-central {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+header img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a{
+    text-decoration: none;
+    color: var(--color-azul);
+}
+
+nav {
+    margin-top: 15px;
+}
+
+.buscador input {
+    width: 180px;
+}
+
+.accesos {
+    display: flex;
+    gap: 15px;
+}

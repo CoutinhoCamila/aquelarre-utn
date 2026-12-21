@@ -38,9 +38,11 @@
     </header>
     <main>
       <section id="inicio">
-        <h1>Aquelarre</h1>
-        <p>Limpiezas energéticas, rituales y piezas hechas a mano</p>
-        <a href="#productos">Ver más</a>
+         <h1>Aquelarre</h1>
+        <img class="imagen-hero" src="assets/img/Hero/imagen principal.jpg" alt="Rituales y amuletos">
+        <div class="contenido-hero">
+         <a href="#productos">Ver más</a>
+        </div>
       </section>
       <section id="productos">
         <h2>Todos los productos</h2>
@@ -79,7 +81,12 @@
         </article>
       </div>
       </section>
-      <section id="informacion"></section>
+      <section id="informacion">
+        <h2>¿Qué es Aquelarre?</h2>
+        <p>Un espacio creado para quienes sienten curiosidad por lo espiritual, lo simbólico y el mundo de la energía.</p>
+        <p>En Aquelarre vas a encontrar tarot, oráculos, piedras, amuletos, rituales y objetos seleccionados para acompañarte en tus propios procesos e intenciones.</p>
+        <p>Creemos en el poder de regalarse un momento, conectar con una intención y encontrar herramientas que nos acompañen en el camino. Explorá, elegí y encontrá aquello que resuene con vos.</p>
+      </section>
       <section id="galeria">
         <h2>Nuestra galería</h2>
         <div class="galeria-container">
@@ -93,8 +100,34 @@
           <img src="assets/img/Galería/péndulo.png" alt="péndulo de piedra">
         </div>
       </section>
-      <section id="contacto"></section>
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+          <label for="telefono">Teléfono:</label>
+          <input type="number" id="telefono" name="telefono" required>
+          <label for="motivo">Motivo de contacto</label>
+          <select id="motivo" name="motivo" required>
+           <option value="pedido">Consulta sobre un pedido</option>
+           <option value="producto">Consulta sobre un producto</option>
+           <option value="tarot">Consulta sobre tarot</option>
+           <option value="otro">Otra consulta</option>
+          </select>
+          <label for="comentarios">Comentarios:</label>
+          <textarea id="comentarios" name="comentarios"></textarea>
+          <input type="checkbox" id="novedades" name="novedades">
+          <label for="novedades">Quiero recibir novedades de Aquelarre</label>
+          <button type="submit">Enviar</button>
+          <button type="reset">Borrar todo</button>
+        </form>
+      </section>
     </main>
-    <footer></footer>
+    <footer>
+      <p>Un espacio para conectar con lo espiritual, lo simbólico y la energía</p>
+      <p>© 2026 Aquelarre - Todos los derechos reservados</p>
+    </footer>
   </body>
 </html>
