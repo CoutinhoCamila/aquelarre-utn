@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aquelarre</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-central">
+        <div class="buscador search">
+          <input type="text" placeholder="Buscar"/>
+          <img src="assets/icons/search_24dp_1D2881_FILL0_wght400_GRAD0_opsz24.svg" alt="buscador">
+        </div>
+        <img src="assets/img/logo.png" alt="Logo de Aquelarre" />
+        <div class="accesos">
+          <a href="#">
+            <img src="assets/icons/person_24dp_1D2881_FILL0_wght400_GRAD0_opsz24.svg" alt="Mi cuenta">
+          </a>
+          <a href="#">
+            <img src="assets/icons/shopping_cart_24dp_1D2881_FILL0_wght400_GRAD0_opsz24.svg" alt="Carrito">
+          </a>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html">Inicio</a>
+          </li>
+          <li>
+            <a href="productos.html">Productos</a>
+          </li>
+          <li><a href="informacion.html">Información</a></li>
+          <li>
+            <a href="galeria.html">Galería</a>
+          </li>
+          <li>
+            <a href="contacto.html">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+       <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+          <label for="telefono">Teléfono:</label>
+          <input type="number" id="telefono" name="telefono" required>
+          <label for="motivo">Motivo de contacto</label>
+          <select id="motivo" name="motivo" required>
+           <option value="pedido">Consulta sobre un pedido</option>
+           <option value="producto">Consulta sobre un producto</option>
+           <option value="tarot">Consulta sobre tarot</option>
+           <option value="otro">Otra consulta</option>
+          </select>
+          <label for="comentarios">Comentarios:</label>
+          <textarea id="comentarios" name="comentarios"></textarea>
+          <div class="checkbox-novedades">
+          <input type="checkbox" id="novedades" name="novedades">
+          <label for="novedades">Quiero recibir novedades de Aquelarre</label>
+          </div>
+          <button type="submit">Enviar</button>
+          <button type="reset">Borrar todo</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>Un espacio para conectar con lo espiritual, lo simbólico y la energía</p>
+      <p>© 2026 Aquelarre - Todos los derechos reservados</p>
+    </footer>
+  </body>
+</html>

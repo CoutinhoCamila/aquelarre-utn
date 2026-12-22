@@ -1,0 +1,40 @@
+#contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+#contacto input,
+#contacto select,
+#contacto textarea {
+    padding: 10px;
+    border: 1px solid var(--color-beige);
+    border-radius: 5px;
+    font-family: "Instrument Sans", sans-serif;
+}
+
+#contacto textarea {
+    min-height: 120px;
+}
+
+#contacto button {
+    padding: 12px;
+    background-color: var(--color-azul);
+    color: var(--color-marfil);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contacto form input[type="checkbox"] {
+    width: auto;
+    align-self: flex-start;
+}
+
+.checkbox-novedades {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}

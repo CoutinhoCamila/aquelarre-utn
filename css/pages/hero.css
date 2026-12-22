@@ -18,9 +18,23 @@
 
 .contenido-hero a {
     display: inline-block;
-    background-color: var(--color-beige);
-    color: var(--color-azul);
+    background-color: var(--color-azul);
+    color: var(--color-marfil);
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    #inicio {
+        height: 350px;
+    }
+
+    .contenido-hero {
+        left: 5%;
+        bottom: 30px;
+    }
+    .imagen-hero {
+        object-position: 40% center;
+    }
 }

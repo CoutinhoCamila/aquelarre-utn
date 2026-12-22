@@ -41,6 +41,7 @@ header {
     justify-content: space-between;
     align-items: center;
     flex-direction: column;
+    padding-top: 15px;
 }
 
 .header-central {
@@ -48,6 +49,7 @@ header {
     align-items: center;
     justify-content: space-between;
     width: 100%;
+    padding: 0 55px;
 }
 
 header img {
@@ -73,10 +75,98 @@ nav {
 }
 
 .buscador input {
-    width: 180px;
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+.buscador img {
+    width: 20px;
+    height: 20px;
 }
 
 .accesos {
     display: flex;
     gap: 15px;
+    width: 210px;
+    justify-content: flex-end;
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--color-beige);
+    padding: 8px;
+    width: 210px;
+}
+
+@media (max-width: 768px) {
+    .header-central {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        padding: 0 10px;
+        gap: 8px;
+    }
+
+    .buscador {
+        width: 140px;
+    }
+
+    header img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .accesos {
+      width: 140px;
+      gap: 8px;
+    }
+    
+    nav ul {
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 0 5px;
+    } 
+     nav a {
+        font-size: 14px;
+     }
+}
+
+.accesos img {
+        width: 26px;
+        height: 26px;
+    }
+
+footer {
+    background-color: var(--color-azul);
+    color: var(--color-marfil);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+.volver {
+    position: absolute;
+    top: 45px;
+    left: 15px;
+}
+
+.volver img {
+    width: 20px;
+    height: 20px;
+}
+
+.volver:hover {
+    opacity: 0.7;
+}
+
+section h1,
+section h2 {
+    text-align: center;
+    color: var(--color-azul);
+    margin-bottom: 30px;
 }

@@ -10,3 +10,9 @@
     height: 200px;
     object-fit: cover;
 }
+
+@media (max-width: 600px) {
+    .galeria-container img {
+        width: 45%;
+    }
+}

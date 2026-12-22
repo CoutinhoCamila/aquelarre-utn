@@ -9,29 +9,34 @@
   <body>
     <header>
       <div class="header-central">
-        <div class="buscador">
-          <input type="text" placeholder="Buscar" />
+        <div class="buscador search">
+          <input type="text" placeholder="Buscar"/>
+          <img src="assets/icons/search_24dp_1D2881_FILL0_wght400_GRAD0_opsz24.svg" alt="buscador">
         </div>
         <img src="assets/img/logo.png" alt="Logo de Aquelarre" />
         <div class="accesos">
-          <a href="#">Usuario</a>
-          <a href="#">Carrito</a>
+          <a href="#">
+            <img src="assets/icons/person_24dp_1D2881_FILL0_wght400_GRAD0_opsz24.svg" alt="Mi cuenta">
+          </a>
+          <a href="#">
+            <img src="assets/icons/shopping_cart_24dp_1D2881_FILL0_wght400_GRAD0_opsz24.svg" alt="Carrito">
+          </a>
         </div>
       </div>
       <nav>
         <ul>
           <li>
-            <a href="#inicio">Inicio</a>
+            <a href="index.html">Inicio</a>
           </li>
           <li>
-            <a href="#productos">Productos</a>
+            <a href="productos.html">Productos</a>
           </li>
-          <li><a href="#informacion">Información</a></li>
+          <li><a href="informacion.html">Información</a></li>
           <li>
-            <a href="#galeria">Galería</a>
+            <a href="galeria.html">Galería</a>
           </li>
           <li>
-            <a href="#contacto">Contacto</a>
+            <a href="contacto.html">Contacto</a>
           </li>
         </ul>
       </nav>
@@ -39,13 +44,13 @@
     <main>
       <section id="inicio">
          <h1>Aquelarre</h1>
-        <img class="imagen-hero" src="assets/img/Hero/imagen principal.jpg" alt="Rituales y amuletos">
+        <img class="imagen-hero" src="assets/img/Hero/original.jpeg" alt="Rituales y amuletos">
         <div class="contenido-hero">
-         <a href="#productos">Ver más</a>
+         <a href="productos.html">Ver más</a>
         </div>
       </section>
       <section id="productos">
-        <h2>Todos los productos</h2>
+        <h2>Explorá nuestras categorías</h2>
         <div class="productos-container">
         <article>
           <a href="dijes.html">
@@ -81,49 +86,7 @@
         </article>
       </div>
       </section>
-      <section id="informacion">
-        <h2>¿Qué es Aquelarre?</h2>
-        <p>Un espacio creado para quienes sienten curiosidad por lo espiritual, lo simbólico y el mundo de la energía.</p>
-        <p>En Aquelarre vas a encontrar tarot, oráculos, piedras, amuletos, rituales y objetos seleccionados para acompañarte en tus propios procesos e intenciones.</p>
-        <p>Creemos en el poder de regalarse un momento, conectar con una intención y encontrar herramientas que nos acompañen en el camino. Explorá, elegí y encontrá aquello que resuene con vos.</p>
-      </section>
-      <section id="galeria">
-        <h2>Nuestra galería</h2>
-        <div class="galeria-container">
-          <img src="assets/img/Galería/anillo nudo de bruja.png" alt="anillo nudo de bruja rojo">
-          <img src="assets/img/Galería/corazón.png" alt="dije corazón">
-          <img src="assets/img/Galería/dije.png" alt="dije?">
-          <img src="assets/img/Galería/escoba de bruja.png" alt="dije escoba de bruja">
-          <img src="assets/img/Galería/estrella.png" alt="dije estrella">
-          <img src="assets/img/Galería/gota.png" alt="dije en forma de gota">
-          <img src="assets/img/Galería/pirita.png" alt="dije de piedra pirita">
-          <img src="assets/img/Galería/péndulo.png" alt="péndulo de piedra">
-        </div>
-      </section>
-      <section id="contacto">
-        <h2>Contacto</h2>
-        <form>
-          <label for="nombre">Nombre:</label>
-          <input type="text" id="nombre" name="nombre" required>
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" required>
-          <label for="telefono">Teléfono:</label>
-          <input type="number" id="telefono" name="telefono" required>
-          <label for="motivo">Motivo de contacto</label>
-          <select id="motivo" name="motivo" required>
-           <option value="pedido">Consulta sobre un pedido</option>
-           <option value="producto">Consulta sobre un producto</option>
-           <option value="tarot">Consulta sobre tarot</option>
-           <option value="otro">Otra consulta</option>
-          </select>
-          <label for="comentarios">Comentarios:</label>
-          <textarea id="comentarios" name="comentarios"></textarea>
-          <input type="checkbox" id="novedades" name="novedades">
-          <label for="novedades">Quiero recibir novedades de Aquelarre</label>
-          <button type="submit">Enviar</button>
-          <button type="reset">Borrar todo</button>
-        </form>
-      </section>
+
     </main>
     <footer>
       <p>Un espacio para conectar con lo espiritual, lo simbólico y la energía</p>
