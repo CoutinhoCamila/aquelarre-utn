@@ -1,3 +1,5 @@
+/* Galería de imagenes */
+
 .galeria-container {
     display: flex;
     flex-wrap: wrap;

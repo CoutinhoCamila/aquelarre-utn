@@ -1,18 +1,16 @@
+/* Tipografías */
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Piazzolla:wght@400;500;600;700&display=swap');
+
+/* Reset general */
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-@font-face {
-    font-family: "Piazzolla";
-    src: url("../assets/font/Piazzolla/Piazzolla-VariableFont_opsz,wght.ttf");
-}
-
-@font-face {
-    font-family: "Instrument Sans";
-    src: url("../assets/font/Instrument_Sans,Piazzolla/Instrument_Sans/InstrumentSans-VariableFont_wdth,wght.ttf");
-}
+/* Variables de color */
 
 :root {
     --color-azul: #1D2881;
@@ -20,6 +18,8 @@
     --color-marfil: #F8F6F0;
     --color-negro: #000000;
 }
+
+/* Estilos generales */
 
 body {
     font-family: "Instrument Sans", sans-serif;
@@ -35,6 +35,7 @@ section {
     padding: 40px 20px;
 }
 
+/* Encabezado y navegación */
 
 header {
     display: flex;
@@ -74,6 +75,8 @@ nav {
     margin-top: 15px;
 }
 
+/* Buscador e iconos */
+
 .buscador input {
     width: 100%;
     border: none;
@@ -99,6 +102,8 @@ nav {
     padding: 8px;
     width: 210px;
 }
+
+/* Responsive */
 
 @media (max-width: 768px) {
     .header-central {
@@ -138,6 +143,8 @@ nav {
         height: 26px;
     }
 
+/* Pie de página */
+
 footer {
     background-color: var(--color-azul);
     color: var(--color-marfil);
@@ -148,6 +155,8 @@ footer {
 footer p {
     margin: 8px 0;
 }
+
+/* Botón para volver al inicio */
 
 .volver {
     position: absolute;
@@ -163,6 +172,8 @@ footer p {
 .volver:hover {
     opacity: 0.7;
 }
+
+/* Títulos de las secciones */
 
 section h1,
 section h2 {
